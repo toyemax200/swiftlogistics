@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftLogistics | Shipment Tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Swift<span>Logistics</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#tracking">Track Shipment</a>
+                <a href="#about">About Us</a>
+            </div>
+
+            <a href="#tracking" class="nav-button">Track Package</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">DELIVERING TRUST WORLDWIDE</p>
+                <h1>Your Package,<br>
+                    <span>Our Priority.</span>
+                </h1>
+                <p class="hero-description">
+                    Reliable shipping, secure handling and fast
+                    delivery. Track your shipment every step of
+                    the way with SwiftLogistics.
+                </p>
+
+                <a href="#tracking" class="primary-button">
+                    Track Your Shipment →
+                </a>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>24/7</h3>
+                        <p>Shipment tracking</p>
+                    </div>
+                    <div>
+                        <h3>Global</h3>
+                        <p>Delivery network</p>
+                    </div>
+                    <div>
+                        <h3>Secure</h3>
+                        <p>Package handling</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="delivery-card">
+                    <div class="delivery-icon">📦</div>
+                    <h3>Shipment on the move</h3>
+                    <p>We keep your packages moving.</p>
+                    <span class="live-status">● Delivery service</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="tracking-section" id="tracking">
+            <div class="section-heading">
+                <p class="eyebrow">SHIPMENT TRACKING</p>
+                <h2>Where is your package?</h2>
+                <p>Enter your tracking number to see your delivery progress.</p>
+            </div>
+
+            <form id="trackingForm" class="tracking-form">
+                <input
+                    type="text"
+                    id="trackingInput"
+                    placeholder="Enter tracking number e.g. SWIFT001"
+                    required
+                >
+                <button type="submit">Track Package →</button>
+            </form>
+
+            <p class="demo-hint">
+                Try demo tracking numbers: SWIFT001 or SWIFT002
+            </p>
+
+            <div id="trackingResult" class="tracking-result"></div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT WE DO</p>
+                <h2>Our Logistics Services</h2>
+            </div>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚚</div>
+                    <h3>Express Delivery</h3>
+                    <p>Fast and reliable delivery for your urgent shipments.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📦</div>
+                    <h3>Package Shipping</h3>
+                    <p>Safe transportation of packages from origin to destination.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌍</div>
+                    <h3>International Shipping</h3>
+                    <p>Connecting people and businesses across borders.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div>
+                <p class="eyebrow">ABOUT SWIFTLOGISTICS</p>
+                <h2>Moving packages.<br>Building confidence.</h2>
+            </div>
+            <p>
+                Our goal is to make shipping simple, transparent
+                and dependable. We keep customers informed
+                throughout the delivery journey.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#home" class="logo">Swift<span>Logistics</span></a>
+        <p>© 2026 SwiftLogistics. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
